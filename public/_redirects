@@ -1,0 +1,7 @@
+# Cloudflare Pages SPA fallback & clean routes
+/contact /index.html 200
+/calculator /index.html 200
+/services /index.html 200
+/directory /index.html 200
+/faq /index.html 200
+/* /index.html 200
