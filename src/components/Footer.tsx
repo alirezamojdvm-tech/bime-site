@@ -29,6 +29,16 @@ export default function Footer() {
           </div>
         </div>
 
+        <nav aria-label="راهنمای بیمه" className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-xs font-medium text-slate-600">
+          <a href="/thirdparty-calculator/" className="hover:text-slate-950">محاسبه قیمت بیمه شخص ثالث ۱۴۰۵ و استعلام بیمه</a>
+          <a href="/thirdparty-hyundai/" className="hover:text-slate-950">قیمت بیمه شخص ثالث هیوندای ۱۴۰۵ (توسان، سانتافه، آزرا، سوناتا)</a>
+          <a href="/thirdparty-renault/" className="hover:text-slate-950">قیمت بیمه شخص ثالث رنو ۱۴۰۵ (ال ۹۰، ساندرو، کولیوس، تالیسمان)</a>
+          <a href="/thirdparty-chinese-cars/" className="hover:text-slate-950">قیمت بیمه شخص ثالث خودرو چینی ۱۴۰۵ (لیفان، چانگان، هایما، جک)</a>
+          <a href="/thirdparty-iranian-cars/" className="hover:text-slate-950">قیمت بیمه شخص ثالث ساینا، شاهین و سورن پلاس ۱۴۰۵</a>
+          <a href="/thirdparty-japanese-cars/" className="hover:text-slate-950">بیمه شخص ثالث تویوتا هایلوکس، سوزوکی ویتارا و ماکسیما ۱۴۰۵</a>
+          <a href="/elevator-insurance-parsian/" className="hover:text-slate-950">قیمت بیمه آسانسور پارسیان؛ عوامل و مدارک استعلام</a>
+        </nav>
+
         <div className="mt-6 flex flex-col gap-3 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between">
           <p>
             © ۱۴۰۴–۱۴۰۵ {ADVISOR_PROFILE.name}. تمامی حقوق این پرتال مشاوره و خدمات بیمه‌ای محفوظ است.
